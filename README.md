@@ -1,8 +1,10 @@
-# Ruta: Ingeniero de Seguridad de Redes (remoto)
+# Cathall · Network Security Journey
 
-Investigación y plan de carrera personal para llegar a un puesto de **ingeniero de ciberseguridad de redes en modalidad remota** y, más adelante, a **seguridad en la nube**.
+**De egresado a ingeniero de seguridad de redes remoto, documentado paso a paso.**
 
-Punto de partida: egresado reciente en Perú, con conocimientos básicos y sin experiencia laboral en el rubro.
+Este repositorio es mi bitácora de viaje: qué pide de verdad el mercado, qué practico en mi propio laboratorio y el plan que sigo para llegar a un puesto de **ingeniero de ciberseguridad de redes en modalidad remota** y, más adelante, a **seguridad en la nube**.
+
+**Punto de partida:** egresado reciente en Perú, con conocimientos básicos y sin experiencia laboral en el rubro. **Regla del viaje:** primero entender el porqué, después los pasos.
 
 > Investigación hecha el **10 de diciembre de 2026**. Las ofertas de trabajo caducan rápido: los enlaces sirven como referencia de qué pide el mercado, no como vacantes garantizadas.
 

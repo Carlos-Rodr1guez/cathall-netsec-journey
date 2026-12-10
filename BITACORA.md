@@ -27,6 +27,8 @@ Registro de cada pregunta que guio esta investigación, en orden, y qué salió 
 | 4 | 2026-12-10 | Estructurar todo lo hecho para subirlo a GitHub | Este repositorio |
 | 5 | 2026-12-10 | Incluir los laboratorios y prácticas hechos (Wireshark, etc.) | Carpeta [labs](labs/README.md) con los labs 0 a 5 |
 | 6 | 2026-12-10 | Guía completa: resumen de lo que piden y línea de carrera para postular | Documentos [4](docs/04-resumen-de-requisitos.md) a [8](docs/08-cv-y-postulacion.md). Se verificaron de nuevo las certificaciones y cambió el orden recomendado |
+| 7 | 2026-12-10 | Hacer público el repositorio | Primero se reescribió el historial con el correo *noreply* de GitHub para no exponer el correo personal; después se publicó |
+| 8 | 2026-12-10 | Un nombre más personal y llamativo | El repositorio pasó a llamarse **cathall-netsec-journey** |
 
 ## Criterios usados en la investigación
 
