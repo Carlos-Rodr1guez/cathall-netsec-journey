@@ -13,6 +13,7 @@ Punto de partida: egresado reciente en Perú, con conocimientos básicos y sin e
 | 1 | [Ofertas remotas de seguridad de redes](docs/01-ofertas-remotas.md) | Qué ofertas reales hay, qué piden y cuál conviene tomar como meta |
 | 2 | [Del mundo de redes a la seguridad en la nube](docs/02-camino-a-seguridad-en-la-nube.md) | Por qué la nube es la continuación del mismo camino y qué cambia |
 | 3 | [Cómo ganar experiencia siendo egresado](docs/03-como-ganar-experiencia.md) | Prácticas profesionales, puestos de entrada, portafolio y trampas a evitar |
+| 🧪 | [Laboratorios prácticos](labs/README.md) | Laboratorio propio con Kali y Metasploitable: nmap, informe de hallazgos, Wireshark Telnet vs SSH, cuestionario y reconocimiento web |
 | — | [Bitácora de pedidos](BITACORA.md) | Cada pregunta que guio esta investigación y qué salió de ella |
 | — | [Fuentes](FUENTES.md) | Todas las fuentes consultadas, agrupadas por tema |
 
@@ -35,4 +36,6 @@ Egresado ──► Prácticas / Soporte / NOC ──► SOC o Seguridad de redes
 - [x] Investigación de ofertas remotas
 - [x] Análisis de la transición a seguridad en la nube
 - [x] Opciones para ganar experiencia (prácticas, puestos de entrada, portafolio)
+- [x] Laboratorios 0 a 4: montaje, nmap, informe de hallazgos, Wireshark, cuestionario
+- [ ] Laboratorio 5: reconocimiento web y logs (en curso)
 - [ ] Guía completa: plan mes a mes, temario de estudio, CV y proyectos de laboratorio
