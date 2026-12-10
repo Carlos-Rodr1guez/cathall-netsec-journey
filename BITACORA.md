@@ -15,7 +15,7 @@ Registro de cada pregunta que guio esta investigación, en orden, y qué salió 
 | L7 | 2026-11-26 | Ejercicio de Wireshark: Telnet vs SSH | [Lab 3](labs/03-wireshark-telnet-vs-ssh.md) |
 | L8 | 2026-11-26 | Cuestionario de 20 preguntas sobre lo practicado | [Lab 4](labs/04-cuestionario.md): 18/20 |
 | L9 | 2026-11-28 | Continuar con la práctica | [Lab 5](labs/05-reconocimiento-web-y-logs.md), en curso |
-| L10 | 2026-11-28 | Certificaciones para un puesto junior en seguridad de redes y en la nube | Ruta Fortinet FCF → Security+ → CCNA → AZ-900/SC-900, recogida en el [README](README.md) |
+| L10 | 2026-11-28 | Certificaciones para un puesto junior en seguridad de redes y en la nube | Ruta Fortinet FCF → Security+ → CCNA → AZ-900/SC-900. *Revisada el 2026-12-10 en el [documento 5](docs/05-plan-de-carrera.md): la FCF ya no se emite y la CCNA pasa adelante* |
 
 ## Parte 2: investigación de carrera (diciembre de 2026)
 
@@ -26,7 +26,7 @@ Registro de cada pregunta que guio esta investigación, en orden, y qué salió 
 | 3 | 2026-12-10 | Soy egresado reciente con conocimientos básicos: ¿cómo gano experiencia? Opciones de pasantías, prácticas o trabajo | [Documento 3](docs/03-como-ganar-experiencia.md): prácticas profesionales (marco legal verificado), puestos de entrada, alertas sobre ofertas trampa, portafolio propio y plan de 12 meses |
 | 4 | 2026-12-10 | Estructurar todo lo hecho para subirlo a GitHub | Este repositorio |
 | 5 | 2026-12-10 | Incluir los laboratorios y prácticas hechos (Wireshark, etc.) | Carpeta [labs](labs/README.md) con los labs 0 a 5 |
-| 6 | Pendiente | Guía completa | Plan mes a mes, temario de estudio, CV y proyectos de laboratorio |
+| 6 | 2026-12-10 | Guía completa: resumen de lo que piden y línea de carrera para postular | Documentos [4](docs/04-resumen-de-requisitos.md) a [8](docs/08-cv-y-postulacion.md). Se verificaron de nuevo las certificaciones y cambió el orden recomendado |
 
 ## Criterios usados en la investigación
 

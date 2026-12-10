@@ -43,6 +43,29 @@ Consultadas el 10 de diciembre de 2026. Las ofertas de empleo pueden haber cerra
 - [Training Camp: el AZ-500 se retira y lo reemplaza el SC-500](https://trainingcamp.com/articles/az-500-retires-august-31-2026-sc-500-replaces-it-2/)
 - [DEV Community: SC-500 vs AZ-500](https://dev.to/victoria_meisel_d65e0bad3/sc-500-vs-az-500-understanding-the-shift-from-azure-security-to-cloud-and-ai-security-4lbk)
 
+## Certificaciones: verificación de la guía completa
+
+- [Fortinet: cambios del programa NSE (15 de julio de 2026)](https://www.fortinet.com/nse-training-update)
+- [Fortinet: niveles de certificación NSE 1 a NSE 8](https://www.fortinet.com/training-certification)
+- [Smenode Labs: resumen de los cambios de Fortinet](https://smenode-labs.com/blog/fortinet-nse-certification-changes-july-2026/)
+- [Cisco: CCNA, versiones y precio](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html)
+- [CybersecurityGuide: CCNA v2.0](https://cybersecurityguide.org/programs/cybersecurity-certifications/ccna/)
+- [CompTIA: Security+](https://www.comptia.org/en-us/certifications/security/)
+- [CompTIA: Security+ V8 (SY0-801)](https://www.comptia.org/en-us/certifications/security/v8/)
+- [SecuSpark: lanzamiento de la SY0-801 y precio](https://www.secuspark.com/blog/security-plus-sy0-801-release-date)
+- [Palo Alto Networks: certificaciones](https://www.paloaltonetworks.com/services/education/certification)
+
+## Recursos y laboratorio
+
+- [Fortinet Docs: licencia de evaluación permanente de FortiGate-VM (7.4)](https://docs.fortinet.com/document/fortigate/7.4.6/administration-guide/441460)
+- [Fortinet Docs: límites de la licencia de evaluación (7.2)](https://docs.fortinet.com/document/fortigate/7.2.2/administration-guide/441460)
+- [Cisco: Packet Tracer](https://www.cisco.com/web/learning/netacad/course_catalog/PacketTracer.html)
+- [Class Central: curso CCNA de Jeremy's IT Lab](https://classcentral.com/course/youtube-free-ccna-200-301-complete-course-2021-53320)
+- [LearnPath: canales de YouTube para la CCNA en 2026](https://learnwithpath.com/blog/best-youtube-channels-for-ccna-2026)
+- [Professor Messer: Security+ gratuito](https://www.professormesser.com/category/security-plus/)
+- [Ben Heater: Wazuh y NIDS en un laboratorio de VMware](https://benheater.com/vmware-workstation-lab-wazuh-siem-and-nids/)
+- [Ben Heater: monitorear pfSense con Wazuh](https://benheater.com/integrating-pfsense-with-wazuh/)
+
 ## Formación gratuita
 
 - [Aprender21: cursos gratis con certificado en Perú](https://www.aprender21.pe/blog/cursos-gratis-certificado-peru)

@@ -58,7 +58,7 @@ Un reclutador ve cien CV de egresados que dicen "conocimientos en redes". Quien 
 
 - **Laboratorio propio documentado:** escaneos con nmap a máquinas vulnerables de práctica, informes de servicios inseguros (Telnet, FTP, bases de datos expuestas) y capturas de Wireshark comparando protocolos inseguros con seguros. Pulido y publicado en GitHub o LinkedIn, explicando qué se encontró y cómo se defendería. Los primeros ya están en la carpeta [labs](../labs/README.md).
 - **Laboratorio de firewall:** un firewall gratuito como pfSense u OPNsense, con segmentación, VPN y reglas, todo documentado. Es exactamente lo que pide la oferta meta.
-- **Formación gratuita con certificado:** Fortinet FCF y Cisco Networking Academy (en Perú hay un curso de *Fundamentos de Redes y Ciberseguridad* con Pronabec).
+- **Formación gratuita:** cursos de Fortinet NSE 1 (reemplazo de la FCF desde julio de 2026) y Cisco Networking Academy (en Perú hay un curso de *Fundamentos de Redes y Ciberseguridad* con Pronabec).
 - **Voluntariado:** ayudar a una ONG o a un negocio pequeño a ordenar su red y su WiFi, **siempre con autorización por escrito**. Cuenta como experiencia en el CV.
 
 ## Plan recomendado para los próximos 12 meses

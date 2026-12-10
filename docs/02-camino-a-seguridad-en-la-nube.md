@@ -26,7 +26,7 @@ Existe un puesto que demuestra esta continuidad: el **Cloud Network Security Eng
 
 ## Cómo encaja en la ruta
 
-1. **Base de redes y firewalls:** Fortinet FCF → Security+ → CCNA. Es la puerta de entrada (ofertas B y A).
+1. **Base de redes y firewalls:** Fortinet NSE 1 → CCNA → Fortinet NSE 4, con Security+ como opcional. Es la puerta de entrada (ofertas B y A). Detalle y motivo del orden en el [documento 5](05-plan-de-carrera.md).
 2. **Nube básica:** AZ-900 y SC-900, o AWS Cloud Practitioner.
 3. **Seguridad en la nube:** **SC-500** de Microsoft. Verificado: el AZ-500 se retiró el 31 de agosto de 2026 y el SC-500 (*Cloud and AI Security Engineer Associate*) es su reemplazo, ahora con temas de seguridad de IA. Del lado de AWS hay una certificación de seguridad especializada cuya versión vigente queda por confirmar.
 
